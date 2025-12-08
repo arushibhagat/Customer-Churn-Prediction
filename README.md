@@ -1,6 +1,6 @@
 # Customer Churn Prediction
 
-A complete machine learning pipeline for predicting customer churn using the Telco Customer Churn dataset.
+A complete end-to-end machine learning pipeline for predicting customer churn using the Telco Customer Churn dataset.
 
 ## Project Structure
 
