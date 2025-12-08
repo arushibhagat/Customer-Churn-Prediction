@@ -1,0 +1,22 @@
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Database
+# sqlite3 is included in Python standard library
+
+# Model Persistence
+joblib>=1.2.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Excel Export (optional)
+openpyxl>=3.0.0
+
+# Note: If you encounter compatibility issues with older Python versions,
+# you may need to adjust version numbers. Tested with Python 3.8+
+
